@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
+    "kemet-ui": "^4.0.2",
     "marko": "^6.0.0"
   },
   "devDependencies": {
